@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "719690535586",
+    "project_id": "snorelytics",
+    "storage_bucket": "snorelytics.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719690535586:android:cf3fae93d433f9bdc6fdfb",
+        "android_client_info": {
+          "package_name": "com.snorelytics.asheer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719690535586-i4uki3as53b56q4kkdc5fc92svglvk0u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.snorelytics.asheer",
+            "certificate_hash": "e74c3ecd73bbff4415e82717421f0bea066dd9b9"
+          }
+        },
+        {
+          "client_id": "719690535586-bql3k16qhjb0i39hg8eaebmofu7tk80t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxkQY9hBTubKUtgSKF0HrZqCI_ABntCWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719690535586-bql3k16qhjb0i39hg8eaebmofu7tk80t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "719690535586-i78omr01gbv89gd82jk8bn0hvtiad76t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.snorelytics.asheer"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
